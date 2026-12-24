@@ -16,6 +16,6 @@
 - Добавлены блоки отображения информации о пиццах на главной форме с указанием ФИО исполнителя.
 - Оформлена проектная документация в формате Markdown.
 
-![Моё фото](https://github.com/shuyoshodenoaki.png)
+![Моё фото](https://i.pinimg.com/736x/42/d5/c4/42d5c4171e8e0337afe110dd59984005.jpg)
 
 Ссылка на мой профиль GitHub: [shuyoshodenoaki](https://github.com/shuyoshodenoaki)
